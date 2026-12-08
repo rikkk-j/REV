@@ -1,0 +1,41 @@
+name: Bug report
+description: Something is broken or behaves unexpectedly
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you get instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, flags and filters you used. Remove secrets such as API tokens.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: eventkeeper version or commit
+    validations:
+      required: true
+  - type: input
+    id: node
+    attributes:
+      label: Node.js version
+      placeholder: "22.12.0"
+    validations:
+      required: true
+  - type: input
+    id: rpc
+    attributes:
+      label: Stellar RPC endpoint and version
+      description: e.g. soroban-testnet.stellar.org. Include the RPC version if you know it.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
